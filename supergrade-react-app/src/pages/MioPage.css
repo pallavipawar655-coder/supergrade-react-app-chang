@@ -1,0 +1,983 @@
+/* ==============================================
+   MIO PAGE — Combined Styles
+   Merged from: base.css, navbar.css, hero.css,
+   sections.css, stats.css, testimonials.css,
+   security.css, footer.css
+============================================== */
+
+/* ── Scoped wrapper so styles don't leak ── */
+.mio-page {
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  background: #fff;
+  color: #0f1d2e;
+}
+
+/* ==============================================
+   SHARED UTILITIES
+============================================== */
+.mio-page .purple-grid {
+  position: relative;
+}
+
+.mio-page .purple-grid::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(180, 120, 255, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(180, 120, 255, 0.22) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+/* Scroll reveal */
+.mio-page .reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.mio-page .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==============================================
+   NAVBAR
+============================================== */
+.mio-page .mio-nav {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 22px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mio-page .mio-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.mio-page .mio-logo-icon {
+  width: 38px;
+  height: 38px;
+  background: #fff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 900;
+  color: #6c1fd1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.mio-page .mio-logo-text {
+  font-size: 22px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.3px;
+}
+
+.mio-page .nav-right {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.mio-page .nav-pill {
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  color: #fff;
+  border-radius: 50px;
+  padding: 8px 18px;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  transition: background 0.2s, border-color 0.2s;
+  cursor: pointer;
+  background: transparent;
+}
+
+.mio-page .nav-pill:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border-color: #fff;
+}
+
+.mio-page .nav-pill-icon {
+  width: 22px;
+  height: 22px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+}
+
+/* Back button */
+.mio-page .nav-back {
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  color: #fff;
+  border-radius: 50px;
+  padding: 8px 18px;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  transition: background 0.2s, border-color 0.2s;
+  background: transparent;
+  cursor: pointer;
+}
+
+.mio-page .nav-back:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+/* ==============================================
+   HERO SECTION
+============================================== */
+.mio-page .hero-wrap {
+  position: relative;
+  min-height: 620px;
+  background: #5b0fc8;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 100px;
+}
+
+.mio-page .grid-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.mio-page .grid-bg svg {
+  width: 100%;
+  height: 100%;
+  opacity: 0.35;
+}
+
+.mio-page .hero-glow {
+  position: absolute;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 600px;
+  background: radial-gradient(ellipse at center, rgba(120, 40, 220, 0.55) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.mio-page .sp {
+  position: absolute;
+  pointer-events: none;
+}
+.mio-page .sp svg { display: block; }
+.mio-page .sp-a { top: 28%; left: 9%; }
+.mio-page .sp-b { top: 55%; left: 6%; }
+.mio-page .sp-c { top: 22%; right: 8%; }
+.mio-page .sp-d { top: 14%; right: 18%; }
+
+.mio-page .hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.mio-page .hero-title {
+  font-size: clamp(32px, 5vw, 62px);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 18px;
+  letter-spacing: -0.5px;
+}
+
+.mio-page .hero-title .underline-text {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 3px;
+}
+
+.mio-page .hero-subtitle {
+  font-size: 15.5px;
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 600px;
+  margin: 0 auto 32px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.mio-page .btn-demo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  color: #1a1a2e;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  transition: background 0.2s, transform 0.15s;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.mio-page .btn-demo:hover {
+  background: #f0f0ff;
+  color: #1a1a2e;
+  transform: translateY(-1px);
+}
+
+.mio-page .mascot-wrap {
+  position: relative;
+  z-index: 10;
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.mio-page .mascot-svg-wrap {
+  width: 280px;
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.35));
+}
+
+/* ==============================================
+    BELOW HERO
+============================================== */
+.mio-page .below-hero {
+  background: #fff;
+  position: relative;
+  z-index: 6;
+  padding: 80px 20px 60px;
+  text-align: center;
+}
+
+.mio-page .below-hero h2 {
+  font-size: clamp(24px, 3.5vw, 40px);
+  font-weight: 800;
+  color: #0f1d2e;
+  margin-bottom: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+}
+
+.mio-page .below-hero p {
+  font-size: 15px;
+  color: #4a5e72;
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ==============================================
+   FEATURES STRIP
+============================================== */
+.mio-page .features-strip {
+  background: #fff;
+  padding: 60px 0 80px;    
+  border-top: 1px solid #f0f0f0;
+}
+
+.mio-page .features-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.mio-page .features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  justify-items: center;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .mio-page .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.mio-page .feature-item {
+  text-align: center;
+  padding: 0 20px;
+}
+
+.mio-page .feature-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mio-page .feature-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f1d2e;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.mio-page .feature-desc {
+  font-size: 13.5px;
+  color: #5a6a7a;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ==============================================
+   AGENTS SECTION
+============================================== */
+.mio-page .agents-section {
+  background: #5b0fc8;
+  padding: 80px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.mio-page .agents-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.mio-page .agents-heading {
+  margin-bottom: 52px;
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.mio-page .agents-heading h2 {
+  font-size: clamp(22px, 3.5vw, 38px);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.25;
+  margin-bottom: 18px;
+  letter-spacing: -0.3px;
+}
+
+.mio-page .agents-heading p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.65;
+}
+
+.mio-page .agents-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 900px) {
+  .mio-page .agents-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
+
+.mio-page .agent-card {
+  background: #f0eaff;
+  border-radius: 20px;
+  padding: 40px 32px 32px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s cubic-bezier(.34,1.56,.64,1), box-shadow 0.3s ease;
+}
+
+.mio-page .agent-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+}
+
+.mio-page .agent-card-mid {
+  background: #fff;
+}
+
+.mio-page .agent-icon {
+  margin-bottom: 20px;
+}
+
+.mio-page .agent-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 14px;
+}
+
+.mio-page .agent-desc {
+  font-size: 13.5px;
+  color: #3d3d5c;
+  line-height: 1.65;
+  flex: 1;
+  margin-bottom: 24px;
+}
+
+.mio-page .agent-link {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #5b0fc8;
+  text-decoration: none;
+  margin-top: auto;
+  transition: color 0.2s;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.mio-page .agent-link:hover { color: #3a0a8a; }
+.mio-page .agent-link-muted { color: #888; }
+.mio-page .agent-link-muted:hover { color: #555; }
+
+/* ==============================================
+   GETTING STARTED
+============================================== */
+.mio-page .getting-started {
+  background: #fff;
+  padding: 80px 0 90px;
+}
+
+.mio-page .getting-started h2 {
+  font-size: clamp(26px, 3.5vw, 42px);
+  font-weight: 800;
+  color: #0f1d2e;
+  text-align: center;
+  margin-bottom: 56px;
+  letter-spacing: -0.3px;
+}
+
+.mio-page .gs-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.mio-page .gs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  justify-items: center;
+}
+
+@media (max-width: 768px) {
+  .mio-page .gs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mio-page .gs-item {
+  text-align: center;
+  padding: 0 24px;
+}
+
+.mio-page .gs-icon-wrap {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.mio-page .gs-icon-purple { background: #ede8ff; }
+.mio-page .gs-icon-plain  { background: transparent; }
+
+.mio-page .gs-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f1d2e;
+  margin-bottom: 12px;
+}
+
+.mio-page .gs-desc {
+  font-size: 13.5px;
+  color: #5a6a7a;
+  line-height: 1.65;
+  max-width: 240px;
+  margin: 0 auto;
+}
+
+/* ==============================================
+   STATS SECTION
+============================================== */
+.mio-page .stats-section {
+  background: #5b0fc8;
+  padding: 80px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.mio-page .stats-heading {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  margin-bottom: 52px;
+  padding: 0 20px;
+}
+
+.mio-page .stats-heading h2 {
+  font-size: clamp(20px, 3vw, 38px);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 14px;
+  letter-spacing: -0.3px;
+}
+
+.mio-page .stats-heading p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.mio-page .stats-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.mio-page .mascot-bottom-col {
+  flex-shrink: 0;
+  width: 230px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.mio-page .stat-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  padding: 36px 28px 30px;
+  text-align: center;
+  width: 268px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+}
+
+.mio-page .stat-percent {
+  font-size: 60px;
+  font-weight: 300;
+  color: #0f1d2e;
+  line-height: 1;
+  margin-bottom: 14px;
+  letter-spacing: -2px;
+}
+
+.mio-page .stat-lbl {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f1d2e;
+  margin-bottom: 10px;
+}
+
+.mio-page .stat-sub {
+  font-size: 13px;
+  color: #5a6a7a;
+  line-height: 1.55;
+}
+
+/* ==============================================
+   EXTRA STAT CARDS
+============================================== */
+.mio-page .stat-cards-extra {
+  background: #5b0fc8;
+  padding: 32px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.mio-page .extra-cards-row {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.mio-page .extra-stat-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  padding: 32px 36px;
+  width: 340px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+}
+
+.mio-page .extra-stat-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0f1d2e;
+  margin-bottom: 10px;
+}
+
+.mio-page .extra-stat-desc {
+  font-size: 13.5px;
+  color: #5a6a7a;
+  line-height: 1.6;
+}
+
+/* ==============================================
+   TESTIMONIALS
+============================================== */
+.mio-page .testimonials-section {
+  background: #fff;
+  padding: 90px 0 100px;
+}
+
+.mio-page .testimonials-section h2 {
+  font-size: clamp(24px, 3.5vw, 40px);
+  font-weight: 800;
+  color: #0f1d2e;
+  text-align: center;
+  margin-bottom: 52px;
+  letter-spacing: -0.3px;
+}
+
+.mio-page .testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.mio-page .testimonial-card {
+  background: #5b0fc8;
+  border-radius: 20px;
+  padding: 48px 52px 44px;
+  max-width: 720px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.mio-page .quote-open {
+  position: absolute;
+  top: 36px;
+  left: 44px;
+  font-size: 80px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.15);
+  font-family: Georgia, serif;
+  font-weight: 900;
+  user-select: none;
+}
+
+.mio-page .quote-close {
+  position: absolute;
+  bottom: 84px;
+  right: 44px;
+  font-size: 80px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.15);
+  font-family: Georgia, serif;
+  font-weight: 900;
+  user-select: none;
+}
+
+.mio-page .testimonial-text {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.92);
+  line-height: 1.8;
+  margin-bottom: 28px;
+  position: relative;
+  z-index: 2;
+  padding-left: 18px;
+}
+
+.mio-page .testimonial-text p {
+  margin-bottom: 16px;
+}
+
+.mio-page .testimonial-text p:last-child {
+  margin-bottom: 0;
+}
+
+.mio-page .testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+  z-index: 2;
+}
+
+.mio-page .author-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7ab3cc, #3a6fa8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+
+.mio-page .author-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.mio-page .author-role {
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.4;
+}
+
+/* ==============================================
+   SECURITY SECTION
+============================================== */
+.mio-page .security-section {
+  background: #fff;
+  padding: 80px 0 90px;
+  text-align: center;
+}
+
+.mio-page .security-title {
+  font-size: clamp(22px, 3vw, 36px);
+  font-weight: 800;
+  color: #0f1d2e;
+  line-height: 1.25;
+  margin-bottom: 22px;
+  letter-spacing: -0.3px;
+}
+
+.mio-page .security-desc {
+  font-size: 14.5px;
+  color: #4a5e72;
+  max-width: 760px;
+  margin: 0 auto 52px;
+  line-height: 1.75;
+}
+
+.mio-page .badges-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.mio-page .badge-item {
+  transition: transform 0.2s;
+  cursor: pointer;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.12));
+}
+
+.mio-page .badge-item:hover {
+  transform: translateY(-3px) scale(1.05);
+  filter: drop-shadow(0 6px 18px rgba(91, 15, 200, 0.28));
+}
+
+/* ==============================================
+   CTA BANNER
+============================================== */
+.mio-page .cta-banner {
+  background: linear-gradient(135deg, #c9b8f0 0%, #b8a8e8 40%, #a090d8 100%);
+  padding: 60px 0;
+}
+
+.mio-page .cta-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.mio-page .cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.mio-page .cta-text h2 {
+  font-size: clamp(20px, 2.8vw, 34px);
+  font-weight: 700;
+  color: #0f1d2e;
+  line-height: 1.3;
+  letter-spacing: -0.2px;
+}
+
+.mio-page .btn-cta-demo {
+  background: #5b0fc8;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s, transform 0.15s;
+  box-shadow: 0 4px 20px rgba(91, 15, 200, 0.35);
+  display: inline-block;
+  cursor: pointer;
+  border: none;
+}
+
+.mio-page .btn-cta-demo:hover {
+  background: #4a0aa8;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* ==============================================
+   FOOTER
+============================================== */
+.mio-page .site-footer {
+  background: #111118;
+  padding: 36px 0 28px;
+}
+
+.mio-page .footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.mio-page .footer-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 20px;
+}
+
+.mio-page .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.mio-page .footer-logo-icon {
+  font-size: 16px;
+  color: #7c3aed;
+}
+
+.mio-page .footer-logo-brand {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.2px;
+}
+
+.mio-page .footer-copy {
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.45);
+  margin: 0;
+}
+
+.mio-page .footer-right {
+  text-align: right;
+}
+
+.mio-page .footer-biz-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.mio-page .footer-biz-logos {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.mio-page .biz-logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.mio-page .biz-logo:hover { opacity: 0.8; }
+.mio-page .biz-icon { font-size: 14px; }
+.mio-page .biz-name { font-size: 13px; font-weight: 700; }
+
+.mio-page .footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.mio-page .footer-link {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.mio-page .footer-link:hover { color: rgba(255, 255, 255, 0.85); }
+
+/* ==============================================
+   RESPONSIVE
+============================================== */
+@media (max-width: 768px) {
+  .mio-page .mio-nav { padding: 16px 20px; }
+  .mio-page .nav-pill { padding: 6px 12px; font-size: 12px; }
+  .mio-page .hero-wrap { padding-top: 80px; }
+  .mio-page .mascot-svg-wrap { width: 200px; }
+  .mio-page .mascot-bottom-col { width: 180px; }
+  .mio-page .stat-card { width: 220px; }
+  .mio-page .testimonial-card { padding: 40px 28px 36px; }
+}
+
+@media (max-width: 640px) {
+  .mio-page .cta-inner { flex-direction: column; text-align: center; }
+  .mio-page .footer-right { text-align: left; }
+  .mio-page .footer-biz-logos { justify-content: flex-start; }
+  .mio-page .footer-top { flex-direction: column; }
+  .mio-page .footer-bottom { gap: 16px; }
+}

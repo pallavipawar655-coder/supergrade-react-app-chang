@@ -1,0 +1,43 @@
+/* ==============================================
+   SECURITY SECTION
+============================================== */
+.security-section {
+  background: #fff;
+  padding: 80px 0 90px;
+}
+
+.security-title {
+  font-size: clamp(22px, 3vw, 36px);
+  font-weight: 800;
+  color: #0f1d2e;
+  line-height: 1.25;
+  margin-bottom: 22px;
+  letter-spacing: -0.3px;
+}
+
+.security-desc {
+  font-size: 14.5px;
+  color: #4a5e72;
+  max-width: 760px;
+  margin: 0 auto 52px;
+  line-height: 1.75;
+}
+
+.badges-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.badge-item {
+  transition: transform 0.2s;
+  cursor: pointer;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.12));
+}
+
+.badge-item:hover {
+  transform: translateY(-3px) scale(1.05);
+  filter: drop-shadow(0 6px 18px rgba(91, 15, 200, 0.28));
+}

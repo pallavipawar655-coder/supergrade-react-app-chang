@@ -1,0 +1,28 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="mioBg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(60 45) rotate(90) scale(66)">
+      <stop stop-color="#DDF0FF"/>
+      <stop offset="1" stop-color="#B7D9FF"/>
+    </radialGradient>
+    <linearGradient id="mioBody" x1="36" y1="44" x2="84" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#143D79"/>
+      <stop offset="1" stop-color="#0A2247"/>
+    </linearGradient>
+    <linearGradient id="mioFace" x1="34" y1="22" x2="86" y2="66" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7BC4FF"/>
+      <stop offset="1" stop-color="#2F77C7"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#mioBg)"/>
+  <path d="M34 37L42 16L56 29L34 37Z" fill="#274D85"/>
+  <path d="M86 37L78 16L64 29L86 37Z" fill="#274D85"/>
+  <ellipse cx="60" cy="49" rx="30" ry="24" fill="url(#mioFace)"/>
+  <ellipse cx="50" cy="49" rx="4.5" ry="5.5" fill="#052447"/>
+  <ellipse cx="70" cy="49" rx="4.5" ry="5.5" fill="#052447"/>
+  <path d="M53 61C55.5 64 64.5 64 67 61" stroke="#072B53" stroke-width="3" stroke-linecap="round"/>
+  <path d="M35 66C35 54.95 43.95 46 55 46H65C76.05 46 85 54.95 85 66V78C85 86.28 78.28 93 70 93H50C41.72 93 35 86.28 35 78V66Z" fill="url(#mioBody)"/>
+  <rect x="47" y="70" width="26" height="11" rx="5.5" fill="#0EA5E9"/>
+  <circle cx="60" cy="75.5" r="3.5" fill="#062B52"/>
+  <path d="M36 63L26 56" stroke="#1C4D86" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="25" cy="55" r="5" fill="#7BC4FF"/>
+</svg>

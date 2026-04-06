@@ -1,0 +1,326 @@
+/* React Component CSS */
+
+/* Global/Body Reset usually applied at App level, here for completeness */
+body {
+  margin: 0;
+  padding: 0;
+  /* Include 'Inter' from Google Fonts in your app */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Section */
+.academy-section {
+  background: linear-gradient(135deg, #FFEADD 0%, #FFF5EF 50%, #FFECD8 100%);
+  min-height: 100vh;
+  padding: 80px 20px;
+}
+
+/* Title */
+.academy-title {
+  font-size: 52px;
+  font-weight: 700;
+  color: #000;
+  letter-spacing: -1px;
+}
+
+.by-text {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.text-muted {
+  color: #555 !important;
+}
+
+.meritto-logo {
+  gap: 2px;
+}
+
+.meritto-icon {
+  margin-right: 2px;
+  display: inline-flex;
+}
+
+.brand {
+  font-weight: 800;
+  color: #000;
+  font-size: 16px;
+  letter-spacing: -0.5px;
+}
+
+/* Heading */
+.academy-heading {
+  font-size: 42px;
+  font-weight: 600;
+  margin-top: 50px;
+  line-height: 1.35;
+  color: #0f0f0f;
+  letter-spacing: -0.5px;
+}
+
+/* Underline effect */
+.highlight {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.highlight::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0px;
+  width: 100%;
+  height: 8px; /* Thickness of the underline */
+  /* SVG background for a hand-drawn look */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 10' preserveAspectRatio='none'%3E%3Cpath d='M0 7 Q 50 2 100 7' stroke='%23F26A36' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+/* Subtext */
+.academy-subtext {
+  font-size: 17px;
+  color: #3b3b3b;
+  line-height: 1.6;
+  max-width: 680px;
+  font-weight: 400;
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+  .academy-title {
+    font-size: 40px;
+  }
+  .academy-heading {
+    font-size: 30px;
+    margin-top: 35px;
+  }
+  .academy-subtext {
+    font-size: 15px;
+  }
+}
+
+/* Content Section */
+.content-section {
+  background-color: #fbfcfd; /* Very subtle light gray matching the background */
+  padding-top: 60px;
+  padding-bottom: 80px;
+  font-family: 'Inter', sans-serif;
+}
+
+.content-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a1a;
+  letter-spacing: -0.3px;
+}
+
+/* Tabs */
+.nav-tabs-wrapper {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  border-radius: 40px;
+  padding: 0;
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.03);
+  display: inline-flex;
+  overflow: hidden;
+}
+
+.nav-tab {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.nav-tab:hover {
+  background: #fdfdfd;
+}
+
+.nav-tab.active {
+  color: #3b82f6; /* Blue */
+  border-bottom: 2px solid #3b82f6;
+}
+
+/* Cards */
+.resource-card {
+  border: 1px solid #eaeaea;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.06);
+}
+
+.resource-card-img img {
+  border-bottom: 1px solid #f5f5f5; /* Slight separation */
+  object-fit: cover;
+}
+
+.resource-card-body {
+  padding: 24px;
+}
+
+.resource-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+.status-label {
+  font-size: 12px;
+  margin-bottom: -2px;
+}
+
+.status-value {
+  font-size: 14px;
+  color: #333;
+}
+
+.btn-watch {
+  background-color: #ef5350; /* Matches exact red button */
+  color: #fff;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 18px;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.btn-watch:hover {
+  background-color: #d32f2f;
+  color: #fff;
+}
+
+/* Responsive Overrides Content Section */
+@media (max-width: 768px) {
+  .nav-tabs-wrapper {
+    flex-wrap: wrap;
+    border-radius: 16px;
+  }
+  .nav-tab {
+    width: 100%;
+    border-bottom: none;
+    border-left: 2px solid transparent;
+  }
+  .nav-tab.active {
+    border-bottom: none;
+    border-left: 2px solid #3b82f6;
+  }
+}
+
+/* Inside Section */
+.inside-section {
+  background-color: #f7f9fc;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.inside-title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #1a1a1a;
+  letter-spacing: -0.3px;
+}
+
+.text-primary-dark {
+  color: #0b1c3c; /* dark navy */
+}
+
+.logo-card {
+  background: #ffffff;
+  border: 1px solid #f0f0f0;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+  height: 140px;
+  padding: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.logo-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.logo-img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* Insights Section */
+.insights-section {
+  background-color: #f9f9fb;
+}
+
+.insight-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+  transition: box-shadow 0.2s ease;
+}
+
+.insight-card:hover {
+  box-shadow: 0 10px 24px rgba(0,0,0,0.06);
+}
+
+.insight-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.3;
+}
+
+.insight-desc {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.insight-link {
+  color: #F26A36; /* Matching peach/red theme */
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.insight-link:hover {
+  color: #d8572a;
+  text-decoration: underline;
+}
+
+/* Feature Cards */
+.feature-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.05);
+}
+.feature-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+}
+
+.hover-dark:hover {
+  color: #111 !important;
+  text-decoration: underline !important;
+}
+
+.rounded-8 {
+  border-radius: 8px !important;
+}

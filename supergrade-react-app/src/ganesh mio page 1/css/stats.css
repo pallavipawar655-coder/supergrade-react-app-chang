@@ -1,0 +1,130 @@
+/* ==============================================
+   STATS SECTION
+============================================== */
+.stats-section {
+  background: #5b0fc8;
+  padding: 80px 0 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.stats-heading {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+  margin-bottom: 52px;
+  padding: 0 20px;
+}
+
+.stats-heading h2 {
+  font-size: clamp(20px, 3vw, 38px);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 14px;
+  letter-spacing: -0.3px;
+}
+
+.stats-heading p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.stats-bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.mascot-bottom-col {
+  flex-shrink: 0;
+  width: 230px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  padding: 36px 28px 30px;
+  text-align: center;
+  width: 268px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+}
+
+.stat-percent {
+  font-size: 60px;
+  font-weight: 300;
+  color: #0f1d2e;
+  line-height: 1;
+  margin-bottom: 14px;
+  letter-spacing: -2px;
+}
+
+.stat-lbl {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f1d2e;
+  margin-bottom: 10px;
+}
+
+.stat-sub {
+  font-size: 13px;
+  color: #5a6a7a;
+  line-height: 1.55;
+}
+
+/* ==============================================
+   EXTRA STAT CARDS
+============================================== */
+.stat-cards-extra {
+  background: #5b0fc8;
+  padding: 32px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.extra-cards-row {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.extra-stat-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 16px;
+  padding: 32px 36px;
+  width: 340px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+}
+
+.extra-stat-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0f1d2e;
+  margin-bottom: 10px;
+}
+
+.extra-stat-desc {
+  font-size: 13.5px;
+  color: #5a6a7a;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .mascot-bottom-col { width: 180px; }
+  .stat-card { width: 220px; }
+}

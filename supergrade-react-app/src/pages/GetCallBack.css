@@ -1,0 +1,95 @@
+.Schedule-container,
+.schedule-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.schedule-box{
+    display: flex;
+    position: relative;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    max-height: 90vh;
+    overflow-y: auto;
+}
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #666;
+}
+.close-btn:hover {
+    color: #000;
+}
+
+.calendar-section{
+    margin-right: 40px;
+}
+.time-section{
+ width: 200px;   
+}
+.slots {
+    max-height: 200px;
+    overflow-y: auto;
+    padding-right: 5px; /* optional for scrollbar space */
+}
+.slot{
+    display: flex;
+    flex-direction: column;
+}
+.slot-row{
+    margin: 10px 0;
+}
+.time-btn{
+    padding: 10px;
+    background: white;
+    color: #2f6fed;
+    border: 1px solid #2f6fed;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.time-btn.active{
+    background: #2f6fed;
+    color: white;
+}
+.next-btn{
+    padding: 10px 15px;
+    margin-left: 10px;
+    border: none;
+    background: #2f6fed;
+    color: white    ;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.form-section{
+ width: 350px;   
+}
+.form-section input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.Submit-btn{
+    padding: 10px;
+    margin-left: 10px;
+    border: none;
+    background: #2f6fed;
+    color: white    ;
+    border-radius: 5px;
+    cursor: pointer;
+}

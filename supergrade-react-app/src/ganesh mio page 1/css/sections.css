@@ -1,0 +1,203 @@
+/* ==============================================
+   BELOW HERO
+============================================== */
+.below-hero {
+  background: #fff;
+  position: relative;
+  z-index: 6;
+  padding: 80px 20px 60px;
+  text-align: center;
+}
+
+.below-hero h2 {
+  font-size: clamp(24px, 3.5vw, 40px);
+  font-weight: 800;
+  color: #0f1d2e;
+  margin-bottom: 18px;
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+}
+
+.below-hero p {
+  font-size: 15px;
+  color: #4a5e72;
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ==============================================
+   FEATURES STRIP
+============================================== */
+.features-strip {
+  background: #fff;
+  padding: 60px 0 80px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.feature-item {
+  text-align: center;
+  padding: 0 20px;
+}
+
+.feature-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f1d2e;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.feature-desc {
+  font-size: 13.5px;
+  color: #5a6a7a;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ==============================================
+   AGENTS SECTION
+============================================== */
+.agents-section {
+  background: #5b0fc8;
+  padding: 80px 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.agents-heading {
+  margin-bottom: 52px;
+  position: relative;
+  z-index: 2;
+}
+
+.agents-heading h2 {
+  font-size: clamp(22px, 3.5vw, 38px);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.25;
+  margin-bottom: 18px;
+  letter-spacing: -0.3px;
+}
+
+.agents-heading p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.65;
+}
+
+.agent-card {
+  background: #f0eaff;
+  border-radius: 20px;
+  padding: 40px 32px 32px;
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.agent-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+}
+
+.agent-card-mid {
+  background: #fff;
+}
+
+.agent-icon {
+  margin-bottom: 20px;
+}
+
+.agent-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 14px;
+}
+
+.agent-desc {
+  font-size: 13.5px;
+  color: #3d3d5c;
+  line-height: 1.65;
+  flex: 1;
+  margin-bottom: 24px;
+}
+
+.agent-link {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #5b0fc8;
+  text-decoration: none;
+  margin-top: auto;
+  transition: color 0.2s;
+}
+
+.agent-link:hover { color: #3a0a8a; }
+.agent-link-muted { color: #888; }
+.agent-link-muted:hover { color: #555; }
+
+/* ==============================================
+   GETTING STARTED
+============================================== */
+.getting-started {
+  background: #fff;
+  padding: 80px 0 90px;
+}
+
+.getting-started h2 {
+  font-size: clamp(26px, 3.5vw, 42px);
+  font-weight: 800;
+  color: #0f1d2e;
+  text-align: center;
+  margin-bottom: 56px;
+  letter-spacing: -0.3px;
+}
+
+.gs-item {
+  text-align: center;
+  padding: 0 24px;
+}
+
+.gs-icon-wrap {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.gs-icon-purple { background: #ede8ff; }
+.gs-icon-plain  { background: transparent; }
+
+.gs-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f1d2e;
+  margin-bottom: 12px;
+}
+
+.gs-desc {
+  font-size: 13.5px;
+  color: #5a6a7a;
+  line-height: 1.65;
+  max-width: 240px;
+  margin: 0 auto;
+}
