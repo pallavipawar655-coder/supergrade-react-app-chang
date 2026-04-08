@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import './Coaching.css';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
@@ -41,8 +41,8 @@ const trustedInstitutions = [
 
 const crmHighlights = [
   'Automated & Instant Data Exchange',
-  'Real Time Allocation',
-  'Center Wise Visibility',
+  'Real-Time Allocation',
+  'Center-Wise Visibility',
   'Team Hierarchy Management',
   'Advanced Reports & Analytics',
   '360° Communication & Nurturing',
@@ -50,7 +50,7 @@ const crmHighlights = [
 ];
 
 const reportingHighlights = [
-  'Centralized Center Wise Reports',
+  'Centralized Center-Wise Reports',
   '100+ Advanced Dashlets',
   'Drag & Drop Report Builder',
   'Track Agent & Counselor Performance',
@@ -59,17 +59,17 @@ const reportingHighlights = [
 ];
 
 const leadAllocationHighlights = [
-  'Real Time Dynamic Lead Allocation',
-  'Decreased Response Time',
-  'Custom Logics based on signals/interest',
-  'Real Time Reports & Analytics',
+  'Real-Time Dynamic Lead Allocation',
+  'Reduced Response Time',
+  'Custom Logic Based on Signals & Interests',
+  'Real-Time Reports & Analytics',
 ];
 
 const automationHighlights = [
   'Drip Marketing Workflows',
   'Automated Student Journey',
-  'Hyper Personalized Communication',
-  'In Depth Analytics',
+  'Hyper-Personalized Communication',
+  'In-Depth Analytics',
 ];
 
 const paymentHighlights = [
@@ -82,38 +82,52 @@ const paymentHighlights = [
 ];
 
 const optimizationHighlights = [
-  'Real Time Performance Tracking',
-  'Counselor Productivity Reports',
-  'Missed Opportunity Analysis',
-  'Center Wise, Team Wise Reports',
+  'Real-Time Performance Insights',
+  'Advanced Counselor Productivity Analytics',
+  'Opportunity Gap Identification',
+  'Center-wise & Team-wise Performance Reports',
 ];
 
 const studentPortalHighlights = [
-  'One View Dashboard',
-  'Query Management System',
-  'E-commerce Platform',
-  'Instant Notifications',
+  '360° Unified Student Dashboard',
+  'Intelligent Query & Communication Hub',
+  'Built-in Course Commerce Platform',
+  'Instant Alerts & Smart Notifications',
 ];
 
 const leadCentralizationHighlights = [
-  'No manual data exchange',
-  'Complete Visibility and Control',
-  'Student Journey Mapping',
-  'Center wise Restricted Access',
+  'Zero Manual Data Transfers',
+  'Complete Visibility & Control',
+  'End-to-End Student Journey Tracking',
+  'Secure Center-wise Access Management',
 ];
 
 const communicationHighlights = [
-  'Email, SMS Templates',
-  'Remarketing Connectors',
-  'WhatsApp Business API',
-  'Niaa - AI Chatbot',
+  'Omnichannel Communication (Email, SMS, WhatsApp & Calls)',
+  'Centralized Messaging with Local Personalization',
+  'Smart Retargeting with Built-in Ad Integrations',
+  'Real-Time Analytics & Communication Optimization',
 ];
 
 const engagementHighlights = [
-  'Engage one-on-one with WhatsApp Live Chat',
-  'Scale outreach with voice broadcast campaigns',
-  'Get real-time notifications on critical student actions',
-  'Provide 24/7 support to prospective students',
+  'Real-Time WhatsApp Live Chat Engagement',
+  'Scalable Voice Broadcast Campaigns',
+  'Instant Alerts on Key Student Actions',
+  '24/7 Automated Support for Prospects',
+];
+
+const segmentationHighlights = [
+  'Advanced Audience Segmentation',
+  'Personalized Drip & Nurturing Campaigns',
+  'Intelligent Counselor Allocation',
+  'Data-Driven Engagement Strategies',
+];
+
+const dripCampaignHighlights = [
+  'Hyper-Personalized Campaign Execution',
+  'Multi-Channel Content Delivery',
+  'Course-Specific Campaign Templates',
+  'End-to-End Interaction Tracking',
 ];
 
 const segmentationCards = [
@@ -136,13 +150,13 @@ const segmentationCards = [
 const paymentManagementHighlights = [
   'Collect fees through multiple payment modes',
   'Access a comprehensive financial dashboard',
-  'Auto-debit fees on due dates',
-  'Simplify reconciliation and settlements',
+  'Enable auto-debit on due dates',
+  'Streamline reconciliation and settlements',
 ];
 
 const financingHighlights = [
   'Secure the full fee upfront',
-  'Boost enrollment and retain students',
+  'Boost enrollments and improve student retention',
 ];
 
 const Team = () => {
@@ -160,9 +174,9 @@ const Team = () => {
           </h1>
 
           <p className="hero-subheading">
-            #1 Enrollment CRM designed to help you scale your coaching business. Keep a
-            tight control over day to day center operations and grow your enrollments
-            with complete visibility of the student journey
+            #1 Enrollment CRM by Supergrade designed to help you scale your coaching
+            business. Take full control of day-to-day center operations and boost your
+            enrollments with complete visibility across the entire student journey.
           </p>
           <div className="crm-hero-highlights">
             {crmHighlights.map((feature) => (
@@ -209,7 +223,7 @@ const Team = () => {
         <div className="crm-faq-container crm-sales-video-container">
           <div className="crm-trust-block">
             <h2 className="crm-trust-heading">
-              Trusted and <span className="crm-trust-heart">&#10084;</span> by leading Coaching &amp; Training Institutions!
+              Trusted and <span className="crm-trust-heart">&#10084;</span> by leading Coaching &amp; Training Institutions, powered by Supergrade!
             </h2>
             <div className="crm-trust-grid">
               {trustedInstitutions.map((institution) => (
@@ -222,18 +236,21 @@ const Team = () => {
           <div className="crm-scale-block">
             <span className="crm-scale-pill">SCALE YOUR BUSINESS</span>
             <h2 className="crm-scale-heading">
-              Enhance Student Enrollment &amp; Engagement with our Coaching &amp;
-              Multi-Center Training Institutes CRM
+              Enhance Student Enrollment &amp; Engagement with Supergrade CRM for
+              Coaching &amp; Multi-Center Training Institutes
             </h2>
             <p className="crm-scale-copy">
-              Leverage our comprehensive CRM platform designed specifically for coaching
-              and multi-center training institutions, providing you with a deep dive into
-              branch-specific operations. Streamline your team collaboration across
-              different centers, centralizing data for effective student nurturing,
-              <span className="crm-scale-link"> upselling</span>, and retention. With our
-              user-friendly tools, you can ensure minimal drop-off rates and maximize
-              student retention, boosting conversion rates. Deliver an outstanding
-              experience that resonates with your brand and drives enrollments.
+              Leverage Supergrade&apos;s powerful CRM platform, purpose-built for coaching
+              and multi-center training institutes. Gain complete visibility into
+              branch-wise operations while seamlessly managing teams across multiple
+              centers. Centralize your data to enable smarter student nurturing,
+              effective upselling, and improved retention.
+            </p>
+            <p className="crm-scale-copy">
+              With Supergrade&apos;s intuitive and user-friendly tools, reduce drop-offs,
+              maximize student retention, and boost your conversion rates. Deliver a
+              seamless and engaging experience that strengthens your brand and drives
+              consistent enrollments.
             </p>
             <div className="crm-scale-features">
               {crmHighlights.map((feature) => (
@@ -252,16 +269,15 @@ const Team = () => {
               />
             </div>
             <div className="crm-reporting-block">
-              <span className="crm-reporting-pill">ROBUST REPORTING ENGINE</span>
+              <span className="crm-reporting-pill">Robust Reporting Engine by Supergrade</span>
               <h2 className="crm-reporting-heading">
-                Get in depth visibility across centers and geographies
+                Gain deep visibility across all your centers and geographies with Supergrade&apos;s insight-driven dashboards.
               </h2>
               <p className="crm-reporting-copy">
                 360° Visibility with insight-driven Dashboards. Stay on top of your
-                center wise performance with robust
-                <span className="crm-scale-link"> Reports &amp; Analytics</span>. Identify
-                the best performing courses, the bottlenecks, and take strategic calls
-                in real time.
+                center-wise performance using powerful reports and analytics. Identify
+                top-performing courses, uncover bottlenecks, and make data-driven
+                decisions in real time.
               </p>
               <div className="crm-reporting-features">
                 {reportingHighlights.map((feature) => (
@@ -283,15 +299,19 @@ const Team = () => {
             <div className="crm-cross-sell-block">
               <span className="crm-scale-pill">CROSS SELL SIGNALS</span>
               <h2 className="crm-scale-heading">
-                Empower your team by unlocking Cross-sell Opportunities
+                Empower Your Team by Unlocking Cross-Sell Opportunities with Supergrade
               </h2>
               <p className="crm-scale-copy">
-                Intuitive AI features built into Meritto&apos;s purpose-built CRM for
-                Coaching Business enables you to identify cross sell signals and create
-                opportunities. Sell more courses by smartly identifying the student&apos;s
-                intent. This serves as an opportunity to enroll candidates who have
-                benefitted from a previous course into a new one relevant to their field
-                of study.
+                Supergrade&apos;s intelligent, AI-powered CRM is designed specifically for
+                coaching businesses, helping you identify cross-sell opportunities with
+                ease. Leverage smart insights to understand student intent and recommend
+                the right courses at the right time.
+              </p>
+              <p className="crm-scale-copy">
+                Maximize your enrollments by guiding students toward relevant programs
+                based on their past learning journey. Turn satisfied learners into
+                repeat enrollments by offering courses that align perfectly with their
+                goals and interests.
               </p>
               <a href="/" className="crm-cross-sell-link">
                 Know more <span>&rarr;</span>
@@ -307,18 +327,20 @@ const Team = () => {
             </div>
             <div className="crm-allocation-block">
               <h2 className="crm-reporting-heading">
-                Dynamically Allocate Leads to and within Centers
+                Dynamically Allocate Leads Across Centers with Supergrade
               </h2>
               <p className="crm-reporting-copy">
-                Assign right students to the right counselors based on signals and their
-                interest area either in a round robin manner or dynamically, based on your
-                preferred custom logic. This can be done manually or completely automated
-                at both, center level or group level. Whether you have center wise
-                nurturing teams or a centralized group level nurturing team, automatically
-                allocate all incoming teams as per your requirements with the drag and
-                drop allocation logic builder. Intelligent nudges built into the platform
-                decrease your response time and ensures that your team intervenes, at the
-                right time!
+                Supergrade&apos;s intelligent CRM enables you to assign the right students
+                to the right counselors based on their interests and behavioral signals.
+                Whether using round-robin distribution or custom allocation logic, you
+                can ensure optimal lead assignment tailored to your workflow.
+              </p>
+              <p className="crm-reporting-copy">
+                Automate or manage allocations at both center and group levels with
+                ease. Whether you operate center-specific teams or a centralized
+                nurturing team, Supergrade&apos;s drag-and-drop allocation builder gives you
+                full control. Smart alerts and intelligent nudges help reduce response
+                time, ensuring timely engagement with every lead.
               </p>
               <div className="crm-allocation-highlights">
                 {leadAllocationHighlights.map((feature) => (
@@ -343,16 +365,19 @@ const Team = () => {
             <div className="crm-automation-block">
               <span className="crm-scale-pill">GROW YOUR CONVERSIONS</span>
               <h2 className="crm-scale-heading">
-                Create Powerful Automation Flows &amp; run your conversions on Auto Pilot
+                Create Powerful Automation Flows &amp; Run Your Conversions on Autopilot with Supergrade
               </h2>
               <p className="crm-scale-copy">
-                Optimize your inquiry to enrollment rate by analysing student&apos;s
-                interests &amp; tracking their decision-making process. Create powerful
-                <span className="crm-scale-link"> Marketing Automation</span> workflows to
-                nurture each student based on their current stage in the enrollment
-                journey. Intelligent nudges help you automate daily tasks by
-                automatically nudging the students to the next step, even while your team
-                is on leave.
+                Boost your inquiry-to-enrollment conversion rates with Supergrade&apos;s
+                intelligent automation engine. Understand student behavior, track their
+                decision-making journey, and engage them at the right moment with
+                personalized workflows.
+              </p>
+              <p className="crm-scale-copy">
+                Design powerful marketing automation flows to nurture every student based
+                on their stage in the enrollment funnel. With smart nudges and automated
+                actions, Supergrade ensures continuous engagement, keeping your process
+                running smoothly, even when your team is offline.
               </p>
               <div className="crm-automation-highlights">
                 {automationHighlights.map((feature) => (
@@ -406,13 +431,13 @@ const Team = () => {
             <div className="crm-optimization-block">
               <span className="crm-scale-pill">REAL TIME OPTIMIZATION</span>
               <h2 className="crm-scale-heading">
-                Measure, Benchmark, &amp; Enhance the productivity of your teams
+                Measure, Benchmark &amp; Elevate Team Productivity with Supergrade
               </h2>
               <p className="crm-scale-copy">
-                360° Visibility with insight-driven Dashboards. Stay on top of your team
-                wise performance with robust Reports &amp; Analytics. Identify the best
-                performing sales agents, the bottlenecks, and take strategic calls in
-                real time.
+                Gain complete visibility with AI-powered dashboards and actionable
+                insights. Supergrade empowers you to track team performance, uncover
+                bottlenecks, and make smarter decisions in real time, helping your teams
+                perform at their best.
               </p>
               <div className="crm-optimization-highlights">
                 {optimizationHighlights.map((feature) => (
@@ -433,12 +458,12 @@ const Team = () => {
             </div>
             <div className="crm-portal-block">
               <span className="crm-reporting-pill">STUDENT ENROLLMENT PORTAL</span>
-              <h2 className="crm-reporting-heading">One Unified Platform for Students</h2>
+              <h2 className="crm-reporting-heading">Supergrade&apos;s Unified Student Experience Platform</h2>
               <p className="crm-reporting-copy">
-                Empower your candidates to keep a track of their end-to-end journey with
-                a highly configurable centralized dashboard. Improve student experience
-                and increase retention at every step with a single view dashboard to
-                apply, track, communicate, and purchase more courses.
+                Deliver a seamless, end-to-end enrollment journey with Supergrade&apos;s
+                AI-powered, centralized platform. From application to course purchase,
+                students can manage everything effortlessly in one place, driving higher
+                engagement, smoother processes, and improved retention at every step.
               </p>
               <div className="crm-portal-highlights">
                 {studentPortalHighlights.map((feature) => (
@@ -449,7 +474,7 @@ const Team = () => {
                 ))}
               </div>
               <a href="/" className="crm-cross-sell-link">
-                Know more <span>&rarr;</span>
+                Explore Supergrade <span>&rarr;</span>
               </a>
               <div className="crm-portal-visual">
                 <img
@@ -461,17 +486,15 @@ const Team = () => {
               </div>
             </div>
             <div className="crm-centralization-block">
-              <span className="crm-scale-pill">Lead Centralization</span>
-              <h2 className="crm-scale-heading">Centralize your Leads across sources</h2>
+              <span className="crm-scale-pill">LEAD CENTRALIZATION PLATFORM</span>
+              <h2 className="crm-scale-heading">Unify &amp; Manage All Your Leads with Supergrade</h2>
               <p className="crm-scale-copy">
-                Centralize all your leads on a unified platform capture walk-ins as well
-                as all leads generated via offline activities across centers and cities.
-                Meritto&apos;s Lead Centralization Module eliminates duplicity and helps you
-                visualize complete student history in real time. Data across centers is
-                automatically visible to the HQ without any manual data exchange. Capture
-                leads in real time for all your online and paid lead generation sources,
-                incoming calls, social media, digital agencies and more. Allow different
-                centers to upload offline data directly to the centralized repository.
+                Bring all your leads into one powerful, centralized system with
+                Supergrade. Capture and manage walk-ins, offline campaigns, and digital
+                leads across multiple centers and cities, eliminating duplication and
+                ensuring complete visibility of every student&apos;s journey in real time.
+                With seamless data flow between centers and HQ, make faster, smarter
+                decisions without manual effort.
               </p>
               <div className="crm-centralization-highlights">
                 {leadCentralizationHighlights.map((feature) => (
@@ -482,7 +505,7 @@ const Team = () => {
                 ))}
               </div>
               <a href="/" className="crm-cross-sell-link">
-                Know more <span>&rarr;</span>
+                Explore Supergrade <span>&rarr;</span>
               </a>
               <div className="crm-centralization-visual">
                 <div className="crm-centralization-copy-side">
@@ -508,17 +531,15 @@ const Team = () => {
               </div>
             </div>
             <div className="crm-communication-block">
-              <span className="crm-scale-pill">Personalized Communication</span>
-              <h2 className="crm-scale-heading">360° communication with your prospects</h2>
+              <span className="crm-scale-pill">PERSONALIZED COMMUNICATION</span>
+              <h2 className="crm-scale-heading">Engage Every Prospect with Supergrade</h2>
               <p className="crm-scale-copy">
-                Unify your communication across centers and further strengthen your brand
-                positioning. Create centralized communication repositories and allow
-                centers to personalize communication across multiple channels in a
-                targeted manner. Empower your teams to engage with your prospects
-                wherever they are via Emails, SMS, WhatsApp, Outbound Calls and more.
-                Run hyper targeted ads via inbuilt Google and Facebook remarketing
-                connectors. You can also track everyday progress with real-time analytics
-                and accordingly, optimize your communications.
+                Deliver seamless, 360° communication with Supergrade&apos;s unified
+                engagement platform. Centralize your messaging while enabling
+                personalized interactions across channels, ensuring consistent branding
+                and meaningful connections at every touchpoint. Empower your teams to
+                reach prospects wherever they are and optimize outreach with real-time
+                insights.
               </p>
               <div className="crm-communication-highlights">
                 {communicationHighlights.map((feature) => (
@@ -529,7 +550,7 @@ const Team = () => {
                 ))}
               </div>
               <a href="/" className="crm-cross-sell-link">
-                Know More <span>&rarr;</span>
+                Explore Supergrade <span>&rarr;</span>
               </a>
               <div className="crm-communication-visual">
                 <div className="crm-communication-ring">
@@ -546,12 +567,15 @@ const Team = () => {
               </div>
             </div>
             <div className="crm-engagement-block">
+              <span className="crm-scale-pill">MODERN ENGAGEMENT TOOLS</span>
               <h2 className="crm-scale-heading">
-                Boost conversions with Modern Engagement Tools
+                Boost Conversions with Supergrade
               </h2>
               <p className="crm-scale-copy">
-                Connect, communicate, and convert more with a powerful set of innovative
-                solutions to boost student engagement and drive enrollment growth.
+                Drive higher engagement and accelerate enrollments with Supergrade&apos;s
+                powerful suite of modern communication tools. Connect with prospects
+                instantly, nurture relationships at scale, and deliver seamless support
+                throughout their journey.
               </p>
               <div className="crm-engagement-highlights">
                 {engagementHighlights.map((feature) => (
@@ -562,7 +586,7 @@ const Team = () => {
                 ))}
               </div>
               <a href="/" className="crm-cross-sell-link">
-                Know More <span>&rarr;</span>
+                Explore Supergrade <span>&rarr;</span>
               </a>
               <div className="crm-engagement-visual">
                 <div className="crm-engagement-template">
@@ -607,15 +631,26 @@ const Team = () => {
               </div>
             </div>
             <div className="crm-segmentation-block">
-              <span className="crm-scale-pill">Target Right</span>
-              <h2 className="crm-scale-heading">Smart Segmentation</h2>
+              <span className="crm-scale-pill">SMART SEGMENTATION</span>
+              <h2 className="crm-scale-heading">Target Smarter with Supergrade</h2>
               <p className="crm-scale-copy">
-                Create strategic targeted segments based on your prospect&apos;s course
-                preference, location, scores, demographic information, or any other
-                attribute as desired. Use these segments in your Drip Marketing
-                Workflows, nurturing funnels, and counselor allocation to provide a
-                delightful student experience and run personalized nurturing campaigns.
+                Create powerful, data-driven segments based on course preferences,
+                location, academic scores, demographics, and more with Supergrade.
+                Leverage these dynamic segments to run highly personalized campaigns,
+                optimize counselor allocation, and deliver tailored student experiences
+                at every stage of the journey.
               </p>
+              <div className="crm-engagement-highlights">
+                {segmentationHighlights.map((feature) => (
+                  <div key={feature} className="crm-scale-feature">
+                    <span className="crm-scale-feature-icon">&#10003;</span>
+                    <span>{feature}</span>
+                  </div>
+                ))}
+              </div>
+              <a href="/" className="crm-cross-sell-link">
+                Explore Supergrade <span>&rarr;</span>
+              </a>
               <div className="crm-segmentation-visual">
                 <div className="crm-segmentation-copy" />
                 <div className="crm-segmentation-cards-wrap">
@@ -648,16 +683,26 @@ const Team = () => {
               </div>
             </div>
             <div className="crm-drip-block">
-              <span className="crm-scale-pill">Drip Marketing</span>
-              <h2 className="crm-scale-heading">Run Targeted Campaigns</h2>
+              <span className="crm-scale-pill">TARGETED CAMPAIGNS</span>
+              <h2 className="crm-scale-heading">Run High-Impact Campaigns with Supergrade</h2>
               <p className="crm-scale-copy">
-                Run hyper-targeted campaigns straight from your CRM. Send relevant
-                content to students based on the courses they have shown their interest
-                in, on the channels of their choice. Create and Park course specific
-                templates for each segment and ensure uniform brand communication across
-                your group. Map how your candidate interacts with your coaching centers
-                to ensure that the directed communication reaches them.
+                Launch hyper-targeted campaigns directly from Supergrade&apos;s intelligent
+                platform. Deliver personalized content based on student interests,
+                preferred courses, and chosen communication channels, ensuring every
+                interaction is relevant and impactful. Maintain consistent brand
+                communication while tracking engagement across every touchpoint.
               </p>
+              <div className="crm-engagement-highlights">
+                {dripCampaignHighlights.map((feature) => (
+                  <div key={feature} className="crm-scale-feature">
+                    <span className="crm-scale-feature-icon">&#10003;</span>
+                    <span>{feature}</span>
+                  </div>
+                ))}
+              </div>
+              <a href="/" className="crm-cross-sell-link">
+                Explore Supergrade <span>&rarr;</span>
+              </a>
               <div className="crm-drip-visual">
                 <div className="crm-drip-segment">
                   <div className="crm-drip-avatar" />
@@ -681,12 +726,13 @@ const Team = () => {
             <div className="crm-payment-management-block">
               <span className="crm-scale-pill">Payment Management</span>
               <h2 className="crm-scale-heading">
-                Simplify fee management with an in-built payment platform
+                Simplify Fee Management with Supergrade&apos;s Integrated Payment Platform
               </h2>
               <p className="crm-scale-copy">
-                Whether it&apos;s automating fee collection and settlements, offering
-                multiple payment options, collecting fees upfront, optimizing cash flow,
-                or parent communication, it covers everything.
+                From automating fee collection and settlements to offering flexible
+                payment options, Supergrade ensures a seamless financial experience.
+                Improve cash flow, enable upfront payments, and keep parents informed -
+                all from one powerful platform.
               </p>
               <div className="crm-payment-management-highlights">
                 {paymentManagementHighlights.map((feature) => (
@@ -723,12 +769,12 @@ const Team = () => {
             </div>
             <div className="crm-financing-block">
               <span className="crm-scale-pill">Financing</span>
-              <h2 className="crm-scale-heading">Offer flexible EMI payment options</h2>
+              <h2 className="crm-scale-heading">Offer Flexible EMI Payment Options with Supergrade</h2>
               <p className="crm-scale-copy">
-                Eliminate the financial barriers for students and parents by enabling
-                them to pay fees through short-term EMIs. And collect the upfront fee on
-                day 1 from our loan partners, ensuring financial stability for your
-                organization.
+                Remove financial barriers for students and parents by enabling easy
+                short-term EMI options. With Supergrade, you can collect the full fee
+                upfront through trusted financing partners, ensuring steady cash flow and
+                financial stability for your institution.
               </p>
               <div className="crm-financing-highlights">
                 {financingHighlights.map((feature) => (
@@ -739,7 +785,7 @@ const Team = () => {
                 ))}
               </div>
               <a href="/" className="crm-cross-sell-link">
-                Know more <span>&rarr;</span>
+                Know More <span>&rarr;</span>
               </a>
               <div className="crm-financing-visual">
                 <div className="crm-financing-panel">
@@ -776,16 +822,17 @@ const Team = () => {
             </div>
             <div className="crm-report-builder-block">
               <span className="crm-scale-pill">Report Builder</span>
-              <h2 className="crm-scale-heading">Create your own Reports</h2>
+              <h2 className="crm-scale-heading">Create Powerful Custom Reports with Supergrade</h2>
               <p className="crm-scale-copy">
-                Meritto&apos;s Report Builder allows you to create customized reports in
-                just a click. Drag and Drop metrics, define multiple level dependencies,
-                apply key filters, and visualize your data across centers/sub-centers
-                like never before.
+                Supergrade&apos;s advanced Report Builder lets you create fully customized
+                reports in just a few clicks. Drag and drop key metrics, define
+                multi-level dependencies, apply smart filters, and visualize performance
+                across centers and sub-centers effortlessly.
               </p>
               <p className="crm-scale-copy crm-report-builder-secondary">
-                Create Pivot style of reports like Group Level Source Wise Performance
-                Analysis, Center Wise Locality Analysis, Source Wise Pipeline and more.
+                Build pivot-style reports such as Group-Level Source Performance,
+                Center-Wise Locality Analysis, Source-Wise Pipeline tracking, and much
+                more - all in one place.
               </p>
               <div className="crm-report-builder-visual">
                 <div className="crm-report-builder-panel">
@@ -812,18 +859,21 @@ const Team = () => {
             </div>
             <div className="crm-benchmarking-block">
               <span className="crm-scale-pill">Growth Tracking</span>
-              <h2 className="crm-scale-heading">Comparative Benchmarking</h2>
+              <h2 className="crm-scale-heading">Comparative Benchmarking with Supergrade</h2>
               <p className="crm-scale-copy">
-                Benchmark the performance of individual centers/sub-centers with Real
-                Time Benchmarking Dashboards. Identify the best performing centers and
-                track the aggregated progress total tests taken, total students enrolled,
-                total revenue share of all the courses. Get insights on what courses are
-                performing the best and where you need the additional push.
+                Evaluate the performance of your centers and sub-centers with
+                Supergrade&apos;s real-time benchmarking dashboards. Identify top-performing
+                centers, monitor key metrics like total tests conducted, student
+                enrollments, and overall revenue across courses - all in one unified
+                view.
               </p>
               <p className="crm-scale-copy crm-report-builder-secondary">
-                Compare trends and numbers over time to enable enhanced strategic
-                planning and improved efficient options to adapt and reflect on realities
-                and needs.
+                Gain actionable insights into which courses are performing best and where
+                additional focus is needed to drive growth.
+              </p>
+              <p className="crm-scale-copy crm-report-builder-secondary">
+                Analyze trends over time, compare performance data, and make smarter,
+                data-driven decisions to optimize strategy and adapt to evolving needs.
               </p>
               <div className="crm-benchmarking-visual">
                 <div className="crm-benchmarking-chart bar">
@@ -842,17 +892,17 @@ const Team = () => {
             </div>
             <div className="crm-mobile-block">
               <span className="crm-scale-pill">Mobile CRM</span>
-              <h2 className="crm-scale-heading">Mobile CRM for your on ground teams</h2>
+              <h2 className="crm-scale-heading">Mobile CRM for Your On-Ground Teams with Supergrade</h2>
               <p className="crm-scale-copy">
-                Whether your counselors are working from home, on the ground, at events
-                or on campus connects, everything they need to do to contextually engage
-                candidates is just a tap away.
+                Whether your counselors are working remotely, attending events, or
+                engaging on campus, Supergrade ensures everything they need to connect
+                with prospects is just a tap away.
               </p>
               <p className="crm-scale-copy crm-report-builder-secondary">
-                From accessing and updating leads, making calls, adding voice notes or
-                follow-ups to tracking visits and sending emails, SMS or WhatsApp in a
-                single click your counselors can do all that and much more with the
-                Meritto Mobile App.
+                From accessing and updating leads to making calls, adding voice notes,
+                scheduling follow-ups, tracking visits, and sending emails, SMS, or
+                WhatsApp messages - your team can manage it all seamlessly with the
+                Supergrade Mobile App.
               </p>
               <a href="/" className="crm-cross-sell-link">
                 Know More <span>&rarr;</span>
@@ -888,13 +938,16 @@ const Team = () => {
               </div>
             </div>
           </div>
-          <h2>A Quick Guide to Coaching and Training Center CRM</h2>
+          <h2>A Quick Guide to Supergrade CRM for Coaching &amp; Training Centers</h2>
           <p>
-            Still uncertain about our CRM solution&apos;s capabilities? See how it can
-            enhance your operations, offer a panoramic view of your student&apos;s journey,
-            and boost enrollments! Dive into our brief yet enlightening video hosted by
-            a seasoned enrollment expert, who will showcase the game-changing features
-            of our powerful tool. Don&apos;t miss this insightful journey!
+            Still exploring what Supergrade can do for your institution? Discover how it
+            streamlines your operations, provides a complete view of the student
+            journey, and helps boost enrollments.
+          </p>
+          <p>
+            Watch our quick and insightful video, where an experienced enrollment expert
+            walks you through the powerful features of Supergrade and how it can
+            transform your growth strategy. Don&apos;t miss out on this valuable overview!
           </p>
           <div className="crm-sales-video-frame">
             <iframe
@@ -906,21 +959,21 @@ const Team = () => {
             />
           </div>
           <h2>Frequently Asked Questions</h2>
-          <p>Get answers to frequently asked questions about Meritto&apos;s CRM for Coaching &amp; Multi-Center Training Institutes.</p>
+          <p>Get answers to frequently asked questions about Supergrade&apos;s CRM for Coaching &amp; Multi-Center Training Institutes.</p>
 
           <div className="crm-faq-list">
             {[
               'What is a CRM for coaching?',
-              "What are the key features of Meritto's Coaching CRM?",
+              "What are the key features of Supergrade&apos;s Coaching CRM?",
               'What role does an effective CRM play for coaching and training centers?',
-              'How does Meritto automate the enrollment process for the coaching industry?',
-              'Can Meritto Coaching CRM integrate with learning management systems, payment gateways, and marketing tools?',
-              'Why do leading coaching & training Institutes organizations trust Meritto?',
-              "What makes Meritto's Coaching CRM different from generic CRM software?",
-              'How can a CRM help coaching/training institutes manage the number of inquiries?',
-              "How to get started with Meritto's CRM for coaching and training center?",
-              'How does Meritto use AI to optimize enrollments across multiple centers?',
-              "How does Meritto's AI engine assist in cross-selling and upselling opportunities for coaching centers?"
+              'How does Supergrade automate the enrollment process for the coaching industry?',
+              'Can Supergrade Coaching CRM integrate with learning management systems, payment gateways, and marketing tools?',
+              'Why do leading coaching & training institutes trust Supergrade?',
+              "What makes Supergrade&apos;s Coaching CRM different from generic CRM software?",
+              'How can a CRM help coaching/training institutes manage a large number of inquiries?',
+              "How to get started with Supergrade&apos;s CRM for coaching and training centers?",
+              'How does Supergrade use AI to optimize enrollments across multiple centers?',
+              "How does Supergrade&apos;s AI engine assist in cross-selling and upselling opportunities for coaching centers?"
             ].map((question) => (
               <button key={question} type="button" className="crm-faq-item">
                 <span className="crm-faq-item-left">
@@ -945,8 +998,8 @@ const Team = () => {
       <section className="crm-bottom-cta-section">
         <div className="crm-bottom-cta-container">
           <div className="crm-bottom-cta-content">
-            <h2>See Meritto in action</h2>
-            <p>Know how you could equip your teams to be more productive with our purpose-built solution and grow your enrollments like never before.</p>
+            <h2>See Supergrade in Action</h2>
+            <p>Discover how you can empower your teams to be more productive with our purpose-built platform and boost your enrollments like never before.</p>
           </div>
           <div className="crm-bottom-cta-divider"></div>
           <div className="crm-bottom-cta-action">
@@ -964,3 +1017,7 @@ const Team = () => {
 };
 
 export default Team;
+
+
+
+

@@ -95,7 +95,7 @@
   display: flex;
   align-items: center;
   gap: 0.35rem;
-  font-size: 0.95rem;
+  font-size: 0.95rem;   
 }
 
 .schedule-demo-btn {
@@ -150,7 +150,7 @@
 }
 
 .breadcrumb-text {
-  color:  #636973;
+  color:  #636973; 
 }
 
 .hero-heading {
@@ -240,7 +240,7 @@
 
 .phone-group input {
   border-radius: 0 4px 4px 0 !important;
-  border-left: 1px solid #e5e7eb !important;
+  border-left: 1px solid #e5e7eb !important;   
 }
 
 .request-demo-btn {
@@ -579,8 +579,7 @@
 
 .scrolling-grid-section2-gridcontainer .scrolling-card:hover{
   opacity:1;
-}
-.scrolling-card:first-child{
+}scrolling-card:first-child{
   border-left: none;
 }
 .scrolling-card:nth-child(4){
@@ -1415,7 +1414,7 @@
 }
 
 .crm-footer-socials a {
-  width: 36px;
+   width: 36px;
   height: 36px;
   border-radius: 50%;
   border: 1px solid #c7ceda;
@@ -1871,7 +1870,7 @@
   border: 1px solid rgba(255, 255, 255, 0.3);
   overflow: hidden;
   animation: slideUp 0.3s ease-out;
-}
+}   
 
 @keyframes slideUp {
   from { opacity: 0; transform: translateY(20px); }
@@ -1925,7 +1924,7 @@
   font-size: 1rem;
   font-weight: 600;
 }
-
+[]
 .crm-chat-header-info p {
   margin: 0;
   font-size: 0.75rem;

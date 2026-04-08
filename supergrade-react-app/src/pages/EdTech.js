@@ -18,24 +18,24 @@ const Team = () => {
           </div>
 
           <h1 className="hero-heading">
-            EdTech CRM
+            Supergrade EdTech CRM
           </h1>
 
           <p className="hero-subheading">
-            One unified platform for learner acquisition, retention, and upsell. Purpose-built to make your sales and
-            marketing teams more productive.
+            A unified, AI-powered platform designed to streamline learner acquisition, improve retention, and drive upsell
+            opportunities - helping your sales and marketing teams achieve higher productivity and better outcomes.
           </p>
 
           <div className="hero-feature-list">
             {[
-              'Sales Execution & Automation',
-              'Sales Tracking & Performance',
-              'Sales Reporting',
-              'Field Force Automation',
-              'Lead Capture & Centralization',
-              'Marketing Automation',
-              'Raw Data Management',
-              'Extensive Fee Workflows'
+              'Smart Sales Execution & Workflow Automation',
+              'Real-Time Sales Tracking & Performance Insights',
+              'Advanced Sales Analytics & Reporting',
+              'Field Team Enablement & Automation',
+              'Intelligent Lead Capture & Centralized Management',
+              'AI-Driven Marketing Automation',
+              'Secure & Scalable Data Management',
+              'Seamless Fee Management & Payment Workflows'
             ].map((item) => (
               <div className="hero-feature-item" key={item}>
                 <span className="hero-feature-check">&#9711;</span>
@@ -88,25 +88,27 @@ const Team = () => {
       {/* Features Section */}
       <section className="crm-features-section">
         <div className="crm-features-header">
-          <h2>EdTech CRM for tech-first, fast-growing learning businesses</h2>
-          <p>Relieve your sales and marketing teams from the daunting task of molding the student enrollment journey to conform to traditional B2B sales procedures, such as contact mapping, quota definitions, or deal management. Meritto&apos;s EdTech CRM brings everything you need to the table, from consolidating leads to automating key tasks, accelerating sales processes, enabling fee payments, and assessing campaign performance - all on a single, purpose-built, and integrated platform.</p>
+          <h2>AI-Powered EdTech CRM for Fast-Growing, Tech-First Learning Platforms</h2>
+          <p>Supergrade simplifies the entire student enrollment journey by removing the complexities of traditional B2B sales processes like contact mapping, quota management, and deal tracking. Designed specifically for modern EdTech businesses, it empowers your sales and marketing teams to work smarter and faster.</p>
+          <p>From capturing and managing leads to automating critical workflows, accelerating conversions, enabling seamless fee payments, and analyzing campaign performance, Supergrade brings everything together in one unified, intelligent platform.</p>
+          <p>Built for scalability, efficiency, and control, it helps institutions drive growth while delivering a smooth and engaging student experience.</p>
           <div className="crm-edtech-cards-grid">
             <article className="crm-edtech-card">
               <div className="crm-edtech-card-top">
                 <div className="crm-edtech-card-title">
                   <Briefcase size={36} strokeWidth={2.2} />
-                  <h3>Move fast with your sales processes</h3>
+                  <h3>Accelerate Growth with Supergrade Sales Engine</h3>
                 </div>
-                <p>Elevate sales efficiency, identify course sales opportunities, and convert more learners</p>
+                <p>Boost your sales efficiency, uncover high-potential course opportunities, and convert more learners with a smarter, AI-powered approach.</p>
               </div>
               <div className="crm-edtech-card-bottom">
                 <h4>Key features</h4>
                 <ul>
-                  <li>Sales Execution &amp; Automation</li>
-                  <li>Sales Tracking &amp; Performance</li>
-                  <li>Sales Process Designer</li>
-                  <li>Sales Reporting</li>
-                  <li>Field Force Automation</li>
+                  <li>Intelligent Sales Execution &amp; Automation</li>
+                  <li>Real-Time Sales Tracking &amp; Performance Insights</li>
+                  <li>Customizable Sales Process Builder</li>
+                  <li>Advanced Sales Reporting &amp; Analytics</li>
+                  <li>Field Team Productivity &amp; Automation</li>
                 </ul>
               </div>
             </article>
@@ -115,18 +117,18 @@ const Team = () => {
               <div className="crm-edtech-card-top">
                 <div className="crm-edtech-card-title">
                   <Megaphone size={36} strokeWidth={2.2} />
-                  <h3>Get the word out with your marketing</h3>
+                  <h3>Power Your Growth with Supergrade Marketing Suite</h3>
                 </div>
-                <p>Attract right learners, hyper-personalize engagements based on insights, and optimize enrollment marketing spends</p>
+                <p>Reach the right learners, deliver hyper-personalized experiences using intelligent insights, and optimize your enrollment marketing for maximum ROI.</p>
               </div>
               <div className="crm-edtech-card-bottom">
-                <h4>Key features</h4>
+                <h4>Key Features</h4>
                 <ul>
-                  <li>Lead Capture &amp; Centralization</li>
-                  <li>Marketing Automation</li>
-                  <li>Workflow Automation</li>
-                  <li>Advanced Campaign Management</li>
-                  <li>Raw Data Management</li>
+                  <li>Smart Lead Capture &amp; Centralized Management</li>
+                  <li>AI-Driven Marketing Automation</li>
+                  <li>Intelligent Workflow Automation</li>
+                  <li>Advanced Campaign Management &amp; Optimization</li>
+                  <li>Secure &amp; Scalable Data Management</li>
                 </ul>
               </div>
             </article>
@@ -135,24 +137,25 @@ const Team = () => {
               <div className="crm-edtech-card-top">
                 <div className="crm-edtech-card-title">
                   <CreditCard size={36} strokeWidth={2.2} />
-                  <h3>Make fee payments faster and easier</h3>
+                  <h3>Simplify Payments with Supergrade Fee Management</h3>
                 </div>
-                <p>Run discount and scholarship campaigns, generate payment links, and track sales campaign effectiveness</p>
+                <p>Make fee collection faster and more seamless while running flexible discount and scholarship campaigns. Generate payment links instantly and track the effectiveness of your sales campaigns with ease.</p>
               </div>
               <div className="crm-edtech-card-bottom">
-                <h4>Key features</h4>
+                <h4>Key Features</h4>
                 <ul>
-                  <li>Extensive Fee Workflows</li>
-                  <li>Payment Link Generation</li>
-                  <li>Payment Settlement in Multiple Accounts</li>
-                  <li>Reconciliation &amp; Settlement Reports</li>
+                  <li>Smart Fee Management &amp; Workflow Automation</li>
+                  <li>Instant Payment Link Generation</li>
+                  <li>Multi-Account Payment Settlement</li>
+                  <li>Automated Reconciliation &amp; Financial Reporting</li>
                 </ul>
               </div>
             </article>
           </div>
           <div className="crm-edtech-workflow-preview">
-            <h3>We empower you to take control and do what matters the most</h3>
-            <p>Here&apos;s a sneak peek of how Meritto extensive capabilities can super-charge your teams to run high-velocity enrollments.</p>
+            <h3>Take Control. Focus on What Matters Most</h3>
+            <p>Supergrade empowers your teams with intelligent tools to streamline operations and drive what truly matters - growth and enrollments.</p>
+            <p>Here&apos;s a glimpse of how Supergrade&apos;s powerful, AI-driven capabilities help you accelerate performance, boost productivity, and run high-velocity enrollment processes with ease.</p>
             <img
               src="https://dzcu0rfa3nwu9.cloudfront.net/wp-content/uploads/2025/05/Marketing-Team-Assests_0010_Get-the-word-out-about-your-programs-and-courses-1-1.png"
               alt="EdTech CRM workflow preview"
@@ -161,7 +164,8 @@ const Team = () => {
             />
           </div>
           <div className="crm-trust-section">
-            <h3>Trusted &amp; <span className="crm-trust-heart">â¤</span> by educational organizations across spectrums</h3>
+            <h3>Trusted &amp; <span className="crm-trust-heart">❤️</span> by Leading Educational Organizations</h3>
+            <p>Supergrade is trusted by institutions across the education spectrum, empowering them to scale faster, streamline operations, and deliver exceptional learner experiences.</p>
             <div className="crm-trust-logos-grid">
               {[
                 'coursera',
@@ -197,24 +201,23 @@ const Team = () => {
           </div>
           <section className="crm-lead-central-section">
             <div className="crm-lead-central-copy">
-              <span className="crm-lead-central-eyebrow">Lead Centralization &amp; Management</span>
-              <h3>App installs, API or an online inquiry, capture them all</h3>
+              <span className="crm-lead-central-eyebrow">Smart Lead Centralization &amp; Management</span>
+              <h3>Capture every learner interaction - from app installs and APIs to online inquiries - all in one place.</h3>
               <p>
-                Centralize learner inquiries from various channels all while ensuring zero lead leakage and eliminating
-                duplicate leads. Monitor the lead source performances and get actionable insights into the leads in the
-                pipeline.
+                Supergrade ensures zero lead leakage, removes duplicates, and gives you clear visibility into your pipeline with
+                actionable insights to drive better conversions.
               </p>
               <div className="crm-lead-central-features">
                 {[
-                  'Real-Time Source Tracking',
-                  'Dynamic Distribution',
-                  'Lead Verification',
-                  'Lead Ad & Remarketing Connectors',
-                  'Custom Fields & Tags',
-                  'Sales Signals (Lead Score and Strength)'
+                  'Real-Time Source Tracking & Insights',
+                  'Intelligent Lead Distribution',
+                  'Automated Lead Verification',
+                  'Ad & Remarketing Integrations',
+                  'Custom Fields, Tags & Segmentation',
+                  'AI-Powered Sales Signals (Lead Score & Quality)'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
@@ -268,25 +271,25 @@ const Team = () => {
           </section>
           <section className="crm-sales-efficiency-section">
             <div className="crm-sales-efficiency-copy">
-              <span className="crm-lead-central-eyebrow">Sales Management &amp; Process Designer</span>
-              <h3>Ensure high sales efficiency</h3>
+              <span className="crm-lead-central-eyebrow">Sales Management &amp; Process Builder</span>
+              <h3>Drive higher sales efficiency with intelligent lead allocation and streamlined processes.</h3>
               <p>
-                Distribute leads among the right sales reps based on course, location, availability, language, or
-                performance record. Prioritize sales efforts whenever a learner shows high intent, and nurture them down
-                the enrollment funnel.
+                Supergrade helps you assign leads to the right sales reps based on course, location, availability,
+                language, and performance - while prioritizing high-intent learners and guiding them smoothly through the
+                enrollment journey.
               </p>
 
               <div className="crm-lead-central-features">
                 {[
-                  'Smart Views',
-                  'Advanced Lead Distribution',
-                  'Opportunity Management',
-                  'User Management',
-                  'Sales Tracking',
-                  '360Â° Communication Suite'
+                  'Smart Views & Pipeline Visibility',
+                  'Intelligent Lead Distribution',
+                  'Opportunity & Deal Management',
+                  'Team & User Management',
+                  'Real-Time Sales Tracking',
+                  '360° Omnichannel Communication Suite'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
@@ -340,21 +343,21 @@ const Team = () => {
           </section>
           <section className="crm-modern-engagement-section">
             <div className="crm-modern-engagement-copy">
-              <h3>Boost conversions with Modern Engagement Tools</h3>
+              <h3>Boost Conversions with Supergrade Engagement Suite</h3>
               <p>
-                Connect, communicate, and convert more with a powerful set of innovative solutions to boost student
-                engagement and drive enrollment growth.
+                Connect, engage, and convert more learners with Supergrade&apos;s powerful, AI-driven engagement tools designed
+                to enhance student interactions and accelerate enrollment growth.
               </p>
 
               <div className="crm-lead-central-features">
                 {[
-                  'Engage one-on-one with WhatsApp Live Chat',
-                  'Get real-time notifications on critical student actions',
-                  'Scale outreach with voice broadcast campaigns',
-                  'Provide 24/7 support to prospective students'
+                  'Engage learners instantly with WhatsApp & Live Chat',
+                  'Receive real-time alerts on high-intent student actions',
+                  'Scale communication with automated voice campaigns',
+                  'Deliver 24/7 support with AI-powered assistance'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
@@ -393,31 +396,30 @@ const Team = () => {
           </section>
           <section className="crm-user-management-section">
             <div className="crm-user-management-copy">
-              <span className="crm-lead-central-eyebrow">User Management</span>
-              <h3>Take complete control with advanced user management</h3>
+              <span className="crm-lead-central-eyebrow">Advanced User Management &amp; Access Control</span>
+              <h3>Take full control of your teams with Supergrade&apos;s secure and flexible user management system.</h3>
               <p>
-                Define teams and hierarchy to group sales teams based on different geographies, courses, verticals, and
-                other custom logics to enable data sharing based on permission. Mask your potential learner&apos;s data to
-                securely manage it.
+                Define roles, build team hierarchies, and manage access based on geographies, courses, or custom logic -
+                all while ensuring data security and seamless collaboration.
               </p>
 
               <div className="crm-lead-central-features">
                 {[
-                  'Role Based Access',
+                  'Role-Based Access Control',
                   'Teams & Hierarchy Management',
-                  'User Session and Audit Log',
-                  'Data Masking',
+                  'User Activity Tracking & Audit Logs',
+                  'Data Masking for Enhanced Security',
                   'Restricted IP Access',
-                  'Permission Template'
+                  'Custom Permission Templates'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
               </div>
 
-              <a href="/" className="know-more-link">Know more &rarr;</a>
+              <a href="/" className="know-more-link">Know More &rarr;</a>
             </div>
 
             <div className="crm-user-management-visual" aria-hidden="true">
@@ -456,12 +458,16 @@ const Team = () => {
           </section>
           <section className="crm-sales-automation-section">
             <div className="crm-sales-automation-copy">
-              <span className="crm-lead-central-eyebrow">Sales Automation</span>
-              <h3>Equip your sales teams to focus on selling</h3>
+              <span className="crm-lead-central-eyebrow">Smart Sales Automation</span>
+              <h3>Empower your sales teams to focus on what truly matters - converting leads into enrollments.</h3>
               <p>
-                Automate mundane repetitive tasks your sales reps get caught in most of the times and allow them to do
-                what matters the most: engaging leads to enrollment. Whether it&apos;s adding notes, marking follow-ups, or
-                triggering sales communication based on learner activity, we have it all covered.
+                Supergrade automates repetitive tasks, reduces manual effort, and ensures your team spends more time
+                engaging with high-potential learners.
+              </p>
+              <p>
+                From automatically capturing notes and scheduling follow-ups to triggering personalized communication based
+                on learner behavior, Supergrade streamlines every step of the sales journey for maximum efficiency and
+                productivity.
               </p>
             </div>
 
@@ -508,25 +514,24 @@ const Team = () => {
           </section>
           <section className="crm-field-force-section">
             <div className="crm-field-force-copy">
-              <span className="crm-lead-central-eyebrow">Field Force Automation</span>
-              <h3>Empower your sales reps on-ground</h3>
+              <span className="crm-lead-central-eyebrow">Field Force Automation &amp; Mobility</span>
+              <h3>Empower your on-ground sales teams with the tools they need to stay productive, connected, and efficient - anytime, anywhere.</h3>
               <p>
-                Equip your sales reps to track, plan, and contextually engage learners while on the move. From
-                accessing leads, making calls, and adding voice notes to tracking visits and communications - it&apos;s
-                everything you could ask for.
+                Supergrade enables your reps to manage leads, plan visits, and engage learners seamlessly while on the
+                move.
               </p>
 
               <div className="crm-lead-central-features">
                 {[
-                  'Mobile Admin Dashboard',
-                  'In-App Calling',
-                  'Geo Tracking and Route Planning',
-                  'Automate Check-in & Check-outs',
-                  'Mobile App - Field Force Tracking',
-                  'Learner Caller ID'
+                  'Mobile Sales Dashboard & Insights',
+                  'In-App Calling & Communication',
+                  'Geo-Tracking & Smart Route Planning',
+                  'Automated Check-ins & Check-outs',
+                  'Field Force Tracking via Mobile App',
+                  'Smart Caller ID for Learner Context'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
@@ -572,30 +577,29 @@ const Team = () => {
           <section className="crm-marketing-communication-section">
             <div className="crm-marketing-communication-copy">
               <span className="crm-lead-central-eyebrow">Marketing Communication &amp; Automation</span>
-              <h3>Get the word out about your programs and courses</h3>
+              <h3>Amplify your reach and engage learners with precision using Supergrade&apos;s intelligent marketing communication tools.</h3>
               <p>
-                Automate your entire Marketing Communication efforts across channels like Email, SMS, or WhatsApp based
-                on your potential learner&apos;s activity. Strategize the perfect outreach with advanced communication
-                workflows that delivers a hyper-personalized experience.
+                Automate outreach across Email, SMS, and WhatsApp, and deliver personalized experiences based on learner
+                behavior and preferences.
               </p>
 
               <div className="crm-lead-central-features">
                 {[
-                  '360Â° Communication Suite',
-                  'WhatsApp Business API',
-                  'Remarketing Connectors',
-                  'Purpose-built Education Chatbot',
-                  'Drip Marketing Automation and Workflow Builder',
-                  'Communication Performance Reports & Tracking'
+                  '360° Omnichannel Communication Suite',
+                  'WhatsApp Business Integration',
+                  'Advanced Remarketing Integrations',
+                  'AI-Powered Education Chatbot',
+                  'Drip Campaign Automation & Workflow Builder',
+                  'Campaign Performance Tracking & Analytics'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
               </div>
 
-              <a href="/" className="know-more-link">Know more &rarr;</a>
+              <a href="/" className="know-more-link">Know More &rarr;</a>
             </div>
 
             <div className="crm-marketing-communication-visual" aria-hidden="true">
@@ -625,31 +629,30 @@ const Team = () => {
           </section>
           <section className="crm-sales-reporting-section">
             <div className="crm-sales-reporting-copy">
-              <span className="crm-lead-central-eyebrow">Sales Reporting &amp; Performance Management</span>
-              <h3>Measure, benchmark, &amp; enhance your sales team&apos;s efforts</h3>
+              <span className="crm-lead-central-eyebrow">Sales Reporting &amp; Performance Insights</span>
+              <h3>Measure, analyze, and elevate your sales team&apos;s performance with complete visibility.</h3>
               <p>
-                Get 360Â° visibility into your sales team&apos;s performance. Know your best-performing sales agents, the
-                bottlenecks that hold others back from converting more learners, and optimize your sales campaigns in
-                real-time.
+                Supergrade provides real-time insights to identify top performers, uncover bottlenecks, and optimize your
+                sales strategies for better conversions and growth.
               </p>
 
               <div className="crm-lead-central-features">
                 {[
-                  'Real-Time Performance Tracking',
-                  'Missed Opportunity Analysis',
-                  'Sales Rep-wise Performance',
-                  'Team-wise Reports',
-                  'Calling Reports',
-                  'Lead Engagement Reports'
+                  'Real-Time Performance Monitoring',
+                  'Missed Opportunity & Drop-off Analysis',
+                  'Sales Rep Performance Insights',
+                  'Team-Wise Reporting & Benchmarking',
+                  'Call Activity & Communication Reports',
+                  'Lead Engagement & Conversion Analytics'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
               </div>
 
-              <a href="/" className="know-more-link">Know more &rarr;</a>
+              <a href="/" className="know-more-link">Know More &rarr;</a>
             </div>
 
             <div className="crm-sales-reporting-visual" aria-hidden="true">
@@ -704,24 +707,23 @@ const Team = () => {
           </section>
           <section className="crm-sales-notifications-section">
             <div className="crm-sales-notifications-copy">
-              <span className="crm-lead-central-eyebrow">Sales Notifications</span>
-              <h3>Equip your sales teams to cross and up-sell courses</h3>
+              <span className="crm-lead-central-eyebrow">Smart Sales Notifications &amp; Growth Signals</span>
+              <h3>Empower your sales teams to maximize cross-sell and upsell opportunities with intelligent, real-time notifications.</h3>
               <p>
-                Intuitive AI features built into Meritto&apos;s EdTech CRM notify sales reps of cross-selling
-                opportunities whenever there is one. Go further as you identify and enroll alumni who benefitted from a
-                course previously to a newer course relevant to their career.
+                Supergrade uses AI-driven insights to identify the right moments to engage learners, helping you convert
+                more opportunities and increase lifetime value.
               </p>
 
               <div className="crm-lead-central-features">
                 {[
-                  'Smart Nudges',
-                  'Real-Time Allocation',
-                  'Cross-sell/Upsell Signals',
-                  'Increased CLTV',
-                  'ICP Identification'
+                  'Smart Nudges & Actionable Alerts',
+                  'Real-Time Lead Allocation',
+                  'AI-Powered Cross-Sell & Upsell Signals',
+                  'Increased Customer Lifetime Value (CLTV)',
+                  'Ideal Learner Profile Identification'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
@@ -813,20 +815,20 @@ const Team = () => {
           </section>
           <section className="crm-emi-section">
             <div className="crm-emi-copy">
-              <h3>Offer flexible EMI payment options</h3>
+              <h3>Flexible EMI Payment Solutions</h3>
               <p>
-                Eliminate the financial barriers for students and parents by enabling them to pay fees through
-                short-term EMIs. And collect the upfront fee on day 1 from our loan partners, ensuring financial
-                stability for your organization.
+                Make education more accessible by offering flexible EMI options that reduce financial barriers for
+                learners and parents. Supergrade enables you to collect the full fee upfront through trusted financing
+                partners while ensuring a smooth and stress-free payment experience.
               </p>
 
               <div className="crm-lead-central-features">
                 {[
-                  'Secure the full fee upfront',
-                  'Boost enrollment and retain students'
+                  'Upfront Fee Collection via Financing Partners',
+                  'Increase Enrollments & Improve Retention'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
@@ -882,31 +884,30 @@ const Team = () => {
           </section>
           <section className="crm-campaign-roi-section">
             <div className="crm-campaign-roi-copy">
-              <span className="crm-lead-central-eyebrow">Campaign Management</span>
-              <h3>Maximize your Marketing Campaign&apos;s ROI</h3>
+              <span className="crm-lead-central-eyebrow">Advanced Campaign Management</span>
+              <h3>Maximize your marketing ROI with Supergrade&apos;s powerful campaign management tools.</h3>
               <p>
-                Track, measure, and optimize the efficiency of all your enrollment marketing campaigns in real time and
-                maximize the ROI from your marketing spends. Stay on top of your conversion tracking from inquiries and
-                applications.
+                Track, measure, and optimize every enrollment campaign in real time while gaining deep insights into
+                conversions, channels, and performance.
               </p>
 
               <div className="crm-lead-central-features">
                 {[
-                  'Campaign Dashboard',
-                  'Comparative Benchmarking',
-                  'Lead Verification Index',
-                  'Channel & Inventory Classification',
-                  'Mutually Exclusive Impact (MEI)',
-                  'Source Performance Report'
+                  'Real-Time Campaign Dashboard',
+                  'Comparative Performance Benchmarking',
+                  'Lead Quality & Verification Insights',
+                  'Channel & Source Classification',
+                  'Multi-Touch Impact Analysis',
+                  'Source-Wise Performance Reporting'
                 ].map((item) => (
                   <div className="crm-lead-central-feature" key={item}>
-                    <span className="crm-lead-central-check">â—‹</span>
+                    <span className="crm-lead-central-check">&#9711;</span>
                     <span>{item}</span>
                   </div>
                 ))}
               </div>
 
-              <a href="/" className="know-more-link">Know more &rarr;</a>
+              <a href="/" className="know-more-link">Know More &rarr;</a>
             </div>
 
             <div className="crm-campaign-roi-visual" aria-hidden="true">
@@ -966,16 +967,19 @@ const Team = () => {
       {/* Sales Platform Video Section */}
       <section className="crm-sales-video-section">
         <div className="crm-sales-video-container">
-          <h2>Everything you need to know about an EdTech CRM</h2>
+          <h2>Everything You Need to Know About Supergrade CRM</h2>
           <p>
-            Still wondering how our all-in-one platform for student acquisition, retention, and upselling can
-            supercharge your enrollment process? Don&apos;t sweat it! We&apos;ve put together an informative video
-            starring one of our enrollment experts!
+            Still wondering how Supergrade&apos;s all-in-one platform for learner acquisition, retention, and upselling can
+            elevate your enrollment process? Don&apos;t worry - we&apos;ve made it simple for you!
+          </p>
+          <p>
+            Explore our quick overview featuring insights from our experts and discover how Supergrade helps you
+            streamline operations, boost conversions, and deliver seamless learner experiences.
           </p>
 
           <div className="crm-sales-video-frame">
             <iframe
-              src="https://www.youtube.com/embed/i-qzZhPs66k?rel=0"
+              src="https://www.youtube.com/embed/i-qzZhPs66k?si=wi1qbIa_65Gnv4Vd&rel=0"
               title="Enrollment marketing platform video"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerPolicy="strict-origin-when-cross-origin"
@@ -988,9 +992,11 @@ const Team = () => {
       {/* Partner Reviews Section */}
       <section className="crm-partner-reviews-section">
         <div className="crm-partner-reviews-container">
-          <h2>Our partners market our product the best</h2>
+          <h2>Our Partners Speak for Us</h2>
           <p>
-            After all, their reviews are from their <strong>first-hand experience</strong>
+            The best way to understand Supergrade is through the voices of those who use it every day. Our partners
+            share real experiences and insights, reflecting the impact Supergrade creates across their enrollment
+            journey.
           </p>
 
           <div className="crm-partner-reviews-grid">
@@ -1022,25 +1028,25 @@ const Team = () => {
       <section className="crm-faq-section">
         <div className="crm-faq-container">
           <h2>Frequently Asked Questions</h2>
-          <p>Get answers to frequently asked questions about Meritto&apos;s EdTech CRM.</p>
+          <p>Find answers to commonly asked questions about Supergrade&apos;s AI-powered EdTech CRM.</p>
 
           <div className="crm-faq-list">
             {[
-              'What is an Edtech CRM?',
-              'What are the key features of Meritto’s EdTech CRM?',
-              'What is the best CRM for EdTech?',
-              'How does Meritto automate the learner acquisition process for the EdTech industry?',
-              'Why do leading EdTech organizations trust Meritto?',
-              'How does AI help automate repetitive sales tasks in the CRM?',
-              'Why should one choose Meritto’s purpose-built EdTech CRM?',
+              'What is an EdTech CRM?',
+              'What are the key features of Supergrade CRM?',
+              'Why is Supergrade the right CRM for EdTech businesses?',
+              'How does Supergrade streamline learner acquisition?',
+              'Why do leading institutions trust Supergrade?',
+              'How does AI automate repetitive sales tasks in Supergrade?',
+              'What makes Supergrade a purpose-built EdTech CRM?',
               'What is a Sales Platform?',
               'What is a Marketing Platform?',
-              'How is an EdTech CRM different from a Sales CRM?',
-              'What makes Meritto’s EdTech CRM different from generic CRM software?'
+              'How is an EdTech CRM different from a traditional Sales CRM?',
+              'What sets Supergrade apart from generic CRM solutions?'
             ].map((question) => (
               <button key={question} type="button" className="crm-faq-item">
                 <span className="crm-faq-item-left">
-                  <span className="crm-faq-check">âœ”</span>
+                  <span className="crm-faq-check">✔</span>
                   <span className="crm-faq-question">{question}</span>
                 </span>
                 <Plus className="crm-faq-plus-icon" size={24} strokeWidth={2.5} aria-hidden="true" />
@@ -1061,9 +1067,9 @@ const Team = () => {
       <section className="crm-bottom-cta-section">
         <div className="crm-bottom-cta-container">
           <div className="crm-bottom-cta-content">
-            <h2>See Meritto in action</h2>
+            <h2>See Supergrade in action</h2>
             <p>
-              Know how you could equip your teams to be more productive with our purpose-built solutions and
+              Discover how you can empower your teams to be more productive with our purpose-built solutions and
               grow your enrollments like never before.
             </p>
           </div>
